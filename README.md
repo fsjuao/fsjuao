@@ -2,7 +2,7 @@
 
 Bibliotecário formado pela **UFRN**, com experiência em **tratamento de dados** e **gestão de projetos**. Hoje curso **Tecnologia em Logística** na **Fatec São José dos Campos** e o **Mestrado Profissional em Inovação Tecnológica** pela **Universidade Federal de São Paulo (Unifesp)**.
 
-- 🔬 **Bolsista** em projeto de pesquisa financiado pelo **CNPq**, na área de **engenharia hipersônica e sistemas críticos**
+- **Bolsista** em projeto de pesquisa financiado pelo **CNPq**, na área de **engenharia hipersônica e sistemas críticos**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-João_Carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fsjoaocarlos)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--3973--8949-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3973-8949)
