@@ -7,6 +7,7 @@ Bibliotecário formado pela **UFRN**, com experiência em **tratamento de dados*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-João_Carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fsjoaocarlos)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0008--3973--8949-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3973-8949)
+[![Currículo Lattes](https://img.shields.io/badge/Currículo-Lattes-005A9C?style=for-the-badge)](https://buscatextual.cnpq.br/buscatextual/visualizacv.do?id=K2128719J6)
 
 ### Áreas de atuação
 
